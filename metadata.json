@@ -1,0 +1,8 @@
+{
+  "name": "Celcir Transportes LTDA",
+  "description": "Sistema de Logistica",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
